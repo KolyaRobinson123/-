@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Архив сообщений</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <h1>📂 Архив</h1>
+      <div class="stats-bar" id="statsBar">
+        <span id="statTotal">—</span>
+        <span class="dot">·</span>
+        <span id="statDeleted">🗑 —</span>
+        <span class="dot">·</span>
+        <span id="statEdited">✏️ —</span>
+      </div>
+    </header>
+
+    <!-- Search & Filters -->
+    <div class="controls">
+      <input type="search" id="searchInput" placeholder="Поиск по тексту или имени..." />
+      <div class="filters">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="deleted">Удалённые</button>
+        <button class="filter" data-filter="edited">Правки</button>
+        <button class="filter" data-filter="media">Медиа</button>
+      </div>
+    </div>
+
+    <!-- Messages list -->
+    <div class="messages" id="messagesList">
+      <div class="loading" id="loading">Загрузка...</div>
+    </div>
+
+    <!-- Load more -->
+    <button class="load-more" id="loadMore" style="display:none">Ещё</button>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
